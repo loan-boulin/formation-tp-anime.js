@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TP - Votre première librairie : Anime.js</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>TP - Votre première librairie : Anime.js</h1>
+    <p class="subtitle">Animation de librairie</p>
+  </header>
+
+  <main class="container">
+
+    <!-- LA BOX -->
+    <section class="section">
+      <h2>Étape 2 &amp; 3 — La box</h2>
+      <p class="hint">Animez cet élément, puis déclenchez l'animation au clic du bouton.</p>
+
+      <div class="box-wrapper">
+        <div class="box"></div>
+      </div>
+
+      <button id="btn-animate" class="btn">Lancer l'animation</button>
+    </section>
+
+    <!-- LA CARTE -->
+    <section class="section">
+      <h2>Étape 4 — La carte</h2>
+      <p class="hint">Faites apparaître cette carte au chargement de la page.</p>
+
+      <div class="card">
+        <h3>Bienvenue 👋</h3>
+        <p>Cette carte doit apparaître progressivement dès le chargement. Utilisez <code>opacity</code> et <code>translateY</code>.</p>
+      </div>
+    </section>
+
+    <!-- Bonus : Stagger -->
+    <section class="section">
+      <h2>Bonus — Stagger</h2>
+      <p class="hint">Faites apparaître ces éléments en cascade avec <code>anime.stagger()</code>.</p>
+
+      <ul class="item-list">
+        <li class="item">Élément 1</li>
+        <li class="item">Élément 2</li>
+        <li class="item">Élément 3</li>
+        <li class="item">Élément 4</li>
+        <li class="item">Élément 5</li>
+      </ul>
+    </section>
+
+    <!-- Bonus : Timer -->
+    <section class="section">
+      <h2>Bonus — Timer</h2>
+      <p class="hint">Faites apparaître un timer en dessous de ce texte</p>
+    </section>
+
+    <!-- Bonus : Draggable -->
+    <section class="section">
+      <h2>Bonus — Draggable</h2>
+      <p class="hint">Affichez un carré draggable en dessous de ce texte</p>
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
